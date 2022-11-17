@@ -29,4 +29,4 @@ open source: [https://pjreddie.com/darknet/yolo/](https://pjreddie.com/darknet/y
 [https://towardsdatascience.com/yolo-you-only-look-once-real-time-object-detection-explained-492dc9230006](https://towardsdatascience.com/yolo-you-only-look-once-real-time-object-detection-explained-492dc9230006)\
 [https://pjreddie.com/darknet/yolo/](https://pjreddie.com/darknet/yolo/)\
 [https://en.wikipedia.org/wiki/Convolutional_neural_network](https://en.wikipedia.org/wiki/Convolutional_neural_network)\
-[https://www.ibm.com/cloud/learn/convolutional-neural-networks](https://www.ibm.com/cloud/learn/convolutional-neural-networks)\
+[https://www.ibm.com/cloud/learn/convolutional-neural-networks](https://www.ibm.com/cloud/learn/convolutional-neural-networks)
